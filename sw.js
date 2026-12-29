@@ -1,7 +1,7 @@
 // Keeps the whole app on the phone, so that it opens at once and also where the Mac's page cannot be reached.
 // The two lines below are written by dev/stamp.mjs.
-const VERSION = 'd5a248a1366b';
-const FILES = ["./","app-d5a248a1366b.css","app-d5a248a1366b.js","icon-180.png","icon-192.png"];
+const VERSION = '6c49d40b7775';
+const FILES = ["./","app-6c49d40b7775.css","app-6c49d40b7775.js","icon-180.png","icon-192.png"];
 
 const NAME = `suishen-${VERSION}`;
 const HOME = new URL('./', self.location).href;
